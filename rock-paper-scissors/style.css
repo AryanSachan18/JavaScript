@@ -1,0 +1,179 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    height:100vh;
+    width:175vh;
+    background-color:#57059E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+
+
+.gameBox{
+    height:83vh;
+    width:50vh;
+    background-color:aliceblue;
+    display:flex;
+    align-items:center;
+    border-radius: 1.08rem;
+    padding:10px;
+    flex-direction:column;
+    gap:25px;
+}
+h2{
+    font-family:sans-serif;
+    font-size:2rem;
+    display:inline;
+}
+.scoreBox{
+    height:16vh;
+    width:45vh;
+    border:3px inset #57059E;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #f0f4f8;
+    border-radius:1.1rem;
+}
+.yourScore{
+    height:12vh;
+    width:15vh;
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    gap:15px;
+    font-size:1.2rem;
+
+    
+}
+.computerScore{
+    height:12vh;
+    width:15vh;
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    gap:15px;
+    font-size:1.2rem;
+    
+    
+
+}
+h3{
+    color:#4A3E9e;
+}
+p{
+    font-size:2rem;
+
+}
+
+.selection{
+    height:25vh;
+    width:45vh;
+    border:3px outset #57059e;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #f0f4f8; 
+    border-radius: 1rem;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    
+}
+.yourSelection , .cpuSelection{
+    height:100%;
+    width:20vh;
+    font-size:10px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+}
+.yourSelection p, .cpuSelection p {
+    font-size: 1rem; 
+    margin: 0;
+}
+.choose, .waiting {
+    font-size: 0.85rem ;
+    color: #555;
+}
+
+.myselected, .CPUselected {  /* <-- Added the missing dot here */
+    height: 10vh;
+    width: 12vh;
+    background-color: #ffffff;
+    border: 2px dashed #4a3e9e; /* Dashed border looks great for "empty/waiting" slots */
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.rpsBtn{
+    height:auto;
+    width:45vh;
+    display:flex;
+    justify-content: space-evenly;
+    
+}
+.rock,.paper,.scissor{
+    width:14vh;
+    height:auto;
+    font-size:1.6rem;
+    padding:1.1rem;
+    font-weight: bold;
+    border:2px solid #57059E;
+    border-radius:1.05rem;
+    background-color: white;
+    color:#4A3E9e
+}
+.rock:hover{
+    background-color:#57059e;
+    color:white;
+    cursor: pointer;
+}
+.paper:hover{
+    background-color:#57059e;
+    color:white;
+    cursor: pointer;
+}
+.scissor:hover{
+    background-color:#57059e;
+    color:white;
+    cursor: pointer;
+}
+.result{
+    width:45vh;
+    height:8vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size:1.5rem;
+}
+.hide{
+    visibility:hidden;
+}
+.reset{
+    width:45vh;
+    height:4vh;
+    background-color:#57059e;
+    color:white;
+    font-weight: bold;
+    border:2px solid #57059e;
+    border-radius:1.1rem;
+
+}
+.reset:hover{
+    background-color:white;
+    color:#57059E;
+    cursor: pointer;
+}
